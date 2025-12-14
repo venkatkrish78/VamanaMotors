@@ -1,0 +1,136 @@
+import type { Metadata } from 'next'
+import { Inter } from 'next/font/google'
+import './globals.css'
+import { ThemeProvider } from '@/components/theme-provider'
+import Script from 'next/script'
+
+const inter = Inter({ subsets: ['latin'] })
+
+export const dynamic = 'force-dynamic'
+
+export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXTAUTH_URL || 'https://vamana-motors.com'),
+  title: 'Vamana Motors - Tata Authorized Service Centre | Multi-Brand Car Service Tiruvannamalai',
+  description: 'Vamana Motors - Tata Motors Authorized Service Centre in Tiruvannamalai with 20+ years experience. Multi-brand car service, body shop, AC repair, wheel alignment. Best car service in Tiruvannamalai, Polur, Chengam, Gingee.',
+  keywords: 'Tata service center Tiruvannamalai, car service Tiruvannamalai, multi-brand car service, Tata authorized service center near me, car repair Tiruvannamalai, body shop Tiruvannamalai, car AC service Tiruvannamalai, wheel alignment Tiruvannamalai, car service Polur, car service Chengam',
+  openGraph: {
+    title: 'Vamana Motors - Tata Authorized Service Centre Tiruvannamalai',
+    description: '20+ years of trusted car service. Tata authorized + multi-brand service. Call +91 94433 52995',
+    images: ['/og-image.png'],
+    type: 'website',
+  },
+  icons: {
+    icon: '/favicon.svg',
+    shortcut: '/favicon.svg',
+  },
+}
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode
+}) {
+  return (
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <Script src="https://apps.abacus.ai/chatllm/appllm-lib.js" strategy="afterInteractive" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': ['AutomotiveBusiness', 'LocalBusiness'],
+              name: 'Vamana Motors',
+              description: 'Tata Motors Authorized Service Centre and Multi-Brand Car Service',
+              image: 'https://cdn.abacus.ai/images/0c59f4ef-60dc-4bf7-9733-ae02eb7984e0.png',
+              '@id': 'https://vamana-motors.com',
+              url: 'https://vamana-motors.com',
+              telephone: '+919443352995',
+              priceRange: '$$',
+              address: {
+                '@type': 'PostalAddress',
+                streetAddress: 'Chettikula Medu St, Vengikkal',
+                addressLocality: 'Tiruvannamalai',
+                addressRegion: 'Tamil Nadu',
+                postalCode: '606601',
+                addressCountry: 'IN',
+              },
+              geo: {
+                '@type': 'GeoCoordinates',
+                latitude: 12.2303,
+                longitude: 79.0747,
+              },
+              openingHoursSpecification: [
+                {
+                  '@type': 'OpeningHoursSpecification',
+                  dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+                  opens: '09:00',
+                  closes: '19:00',
+                },
+              ],
+              aggregateRating: {
+                '@type': 'AggregateRating',
+                ratingValue: '4.2',
+                reviewCount: '72',
+              },
+              areaServed: [
+                { '@type': 'City', name: 'Tiruvannamalai' },
+                { '@type': 'City', name: 'Polur' },
+                { '@type': 'City', name: 'Chengam' },
+                { '@type': 'City', name: 'Gingee' },
+                { '@type': 'City', name: 'Thirukoilur' },
+              ],
+              paymentAccepted: 'Cash, Credit Card, Debit Card, UPI',
+              hasOfferCatalog: {
+                '@type': 'OfferCatalog',
+                name: 'Car Service Offerings',
+                itemListElement: [
+                  {
+                    '@type': 'Offer',
+                    itemOffered: {
+                      '@type': 'Service',
+                      name: 'Tata Motors Authorized Service',
+                    },
+                  },
+                  {
+                    '@type': 'Offer',
+                    itemOffered: {
+                      '@type': 'Service',
+                      name: 'Multi-Brand Car Service',
+                    },
+                  },
+                  {
+                    '@type': 'Offer',
+                    itemOffered: {
+                      '@type': 'Service',
+                      name: 'Body Shop Denting & Painting',
+                    },
+                  },
+                  {
+                    '@type': 'Offer',
+                    itemOffered: {
+                      '@type': 'Service',
+                      name: 'AC Service & Repair',
+                    },
+                  },
+                  {
+                    '@type': 'Offer',
+                    itemOffered: {
+                      '@type': 'Service',
+                      name: 'Wheel Alignment & Balancing',
+                    },
+                  },
+                ],
+              },
+            }),
+          }}
+        />
+      </head>
+      <body className={inter.className} suppressHydrationWarning>
+        <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false}>
+          {children}
+        </ThemeProvider>
+      </body>
+    </html>
+  )
+}
