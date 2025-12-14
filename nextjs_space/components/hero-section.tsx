@@ -42,7 +42,7 @@ export default function HeroSection() {
             animate={inView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6, delay: 0.1 }}
           >
-            <span className="text-blue-300">Tata Authorized</span> Service Centre
+            <span className="text-blue-300" style={{ fontFamily: 'Helvetica, Arial, sans-serif', fontWeight: 900, letterSpacing: '0.02em' }}>TATA Motors</span> authorised service centre
           </motion.h1>
 
           <motion.p
