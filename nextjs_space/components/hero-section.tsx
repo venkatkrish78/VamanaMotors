@@ -43,8 +43,6 @@ export default function HeroSection() {
             transition={{ duration: 0.6, delay: 0.1 }}
           >
             <span className="text-blue-300">Tata Authorized</span> Service Centre
-            <br />
-            <span className="text-white">+ Multi-Brand</span> Car Service
           </motion.h1>
 
           <motion.p
