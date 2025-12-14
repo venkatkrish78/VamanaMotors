@@ -110,7 +110,7 @@ export default function LocationSection() {
           >
             <div className="w-full h-full min-h-[400px] relative">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3912.7!2d79.0747!3d12.2303!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDEzJzQ5LjEiTiA3OcKwMDQnMjguOSJF!5e0!3m2!1sen!2sin!4v1234567890"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3908.5!2d79.0716246!3d12.247051!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bacc0f3e6be534f%3A0xd17ed1c92399c3d1!2sVAMANA%20MOTORS!5e0!3m2!1sen!2sin!4v1734160890123"
                 width="100%"
                 height="100%"
                 style={{ border: 0, minHeight: '400px' }}
