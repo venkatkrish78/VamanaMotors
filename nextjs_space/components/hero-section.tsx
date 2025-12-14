@@ -14,8 +14,8 @@ export default function HeroSection() {
       <div className="absolute inset-0 opacity-20">
         <div className="relative w-full h-full">
           <Image
-            src="https://cdn.abacus.ai/images/e4081ab3-fa16-4dba-a692-d707bfcebd46.png"
-            alt="Vamana Motors service area with Tata car in Tiruvannamalai"
+            src="https://cdn.abacus.ai/images/bf47a8c8-1803-409e-841d-f814245b1045.png"
+            alt="New Tata Sierra yellow car at Vamana Motors Tiruvannamalai"
             fill
             className="object-cover"
             priority
