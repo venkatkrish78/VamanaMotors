@@ -10,7 +10,7 @@ export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXTAUTH_URL || 'https://vamana-motors.com'),
-  title: 'Vamana Motors - TATA Authorized Service Centre | Multi-Brand Car Service Tiruvannamalai',
+  title: 'Vamana Motors - TATA Authorized Service Centre Tiruvannamalai',
   description: 'Vamana Motors - Tata Motors Authorized Service Centre in Tiruvannamalai with 20+ years experience. Multi-brand car service, body shop, AC repair, wheel alignment. Best car service in Tiruvannamalai, Polur, Chengam, Gingee.',
   keywords: 'Tata service center Tiruvannamalai, car service Tiruvannamalai, multi-brand car service, Tata authorized service center near me, car repair Tiruvannamalai, body shop Tiruvannamalai, car AC service Tiruvannamalai, wheel alignment Tiruvannamalai, car service Polur, car service Chengam',
   openGraph: {
