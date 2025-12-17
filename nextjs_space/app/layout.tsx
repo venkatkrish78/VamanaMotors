@@ -10,7 +10,7 @@ const inter = Inter({ subsets: ['latin'] })
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXTAUTH_URL || 'https://vamana-motors.com'),
+  metadataBase: new URL(process.env.NEXTAUTH_URL || 'https://vamanamotors.com'),
   title: 'Vamana Motors - TATA Authorized Service Centre Tiruvannamalai',
   description: 'Vamana Motors - Tata Motors Authorized Service Centre in Tiruvannamalai with 20+ years experience. Multi-brand car service, body shop, AC repair, wheel alignment. Best car service in Tiruvannamalai, Polur, Chengam, Gingee.',
   keywords: 'Tata service center Tiruvannamalai, car service Tiruvannamalai, multi-brand car service, Tata authorized service center near me, car repair Tiruvannamalai, body shop Tiruvannamalai, car AC service Tiruvannamalai, wheel alignment Tiruvannamalai, car service Polur, car service Chengam',
@@ -44,8 +44,8 @@ export default function RootLayout({
               name: 'Vamana Motors',
               description: 'Tata Motors Authorized Service Centre and Multi-Brand Car Service',
               image: 'https://cdn.abacus.ai/images/0c59f4ef-60dc-4bf7-9733-ae02eb7984e0.png',
-              '@id': 'https://vamana-motors.com',
-              url: 'https://vamana-motors.com',
+              '@id': 'https://vamanamotors.com',
+              url: 'https://vamanamotors.com',
               telephone: '+919443352995',
               priceRange: '$$',
               address: {
