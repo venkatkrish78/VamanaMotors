@@ -11,9 +11,9 @@ export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXTAUTH_URL || 'https://vamanamotors.com'),
-  title: 'Vamana Motors - TATA Authorized Service Centre Tiruvannamalai',
-  description: 'Vamana Motors - Tata Motors Authorized Service Centre in Tiruvannamalai with 20+ years experience. Multi-brand car service, body shop, AC repair, wheel alignment. Best car service in Tiruvannamalai, Polur, Chengam, Gingee.',
-  keywords: 'Tata service center Tiruvannamalai, car service Tiruvannamalai, multi-brand car service, Tata authorized service center near me, car repair Tiruvannamalai, body shop Tiruvannamalai, car AC service Tiruvannamalai, wheel alignment Tiruvannamalai, car service Polur, car service Chengam',
+  title: 'Vamana Motors - TATA Authorized Car Service Centre Tiruvannamalai',
+  description: 'Vamana Motors - Tata Motors Authorized Car Service Centre in Tiruvannamalai with 20+ years experience. Multi-brand car service, body shop, AC repair, wheel alignment. Best car service in Tiruvannamalai, Polur, Chengam, Gingee.',
+  keywords: 'Tata service center Tiruvannamalai, car service Tiruvannamalai, multi-brand car service, Tata authorized car service center near me, car service centre near me, auto repair shop near me, car repair Tiruvannamalai, body shop Tiruvannamalai, car AC service Tiruvannamalai, wheel alignment Tiruvannamalai, car service Polur, car service Chengam',
   openGraph: {
     title: 'Vamana Motors - Tata Authorized Service Centre Tiruvannamalai',
     description: '20+ years of trusted car service. Tata authorized + multi-brand service. Call +91 94433 52995',
@@ -42,7 +42,7 @@ export default function RootLayout({
               '@context': 'https://schema.org',
               '@type': ['AutomotiveBusiness', 'LocalBusiness'],
               name: 'Vamana Motors',
-              description: 'Tata Motors Authorized Service Centre and Multi-Brand Car Service',
+              description: 'Tata Motors Authorized Car Service Centre and Multi-Brand Car Service',
               image: 'https://cdn.abacus.ai/images/0c59f4ef-60dc-4bf7-9733-ae02eb7984e0.png',
               '@id': 'https://vamanamotors.com',
               url: 'https://vamanamotors.com',
@@ -90,7 +90,7 @@ export default function RootLayout({
                     '@type': 'Offer',
                     itemOffered: {
                       '@type': 'Service',
-                      name: 'Tata Motors Authorized Service',
+                      name: 'Tata Motors Authorized Car Service',
                     },
                   },
                   {
