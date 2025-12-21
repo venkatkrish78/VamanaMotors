@@ -17,12 +17,15 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Vamana Motors - Tata Authorized Service Centre Tiruvannamalai',
     description: '20+ years of trusted car service. Tata authorized + multi-brand service. Call +91 94433 52995',
-    images: ['/og-image.png'],
+    images: ['/og-image.jpg'],
     type: 'website',
   },
   icons: {
-    icon: '/favicon.svg',
-    shortcut: '/favicon.svg',
+    icon: [
+      { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+      { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+    ],
+    apple: '/apple-touch-icon.png',
   },
 }
 

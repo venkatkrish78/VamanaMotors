@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 import { Phone, Menu, X } from 'lucide-react'
 import { useState, useEffect } from 'react'
@@ -37,11 +38,15 @@ export default function Header() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="flex items-center justify-between h-16 sm:h-20">
-          <Link href="/" className="flex items-center space-x-2 group">
-            <div className="text-xl sm:text-2xl font-bold">
-              <span className="text-blue-600 group-hover:text-blue-700 transition-colors">Vamana</span>
-              <span className="text-slate-800 group-hover:text-slate-900 transition-colors"> Motors</span>
-            </div>
+          <Link href="/" className="flex items-center group">
+            <Image
+              src="/vamana-logo-transparent.png"
+              alt="Vamana Motors"
+              width={180}
+              height={44}
+              priority
+              className="h-11 w-auto"
+            />
           </Link>
 
           <nav className="hidden md:flex items-center space-x-1">
