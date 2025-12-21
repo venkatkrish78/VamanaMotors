@@ -38,7 +38,7 @@ export default function Header() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="flex items-center justify-between h-16 sm:h-20">
-          <Link href="/" className="flex items-center group">
+          <Link href="/" className="flex items-center space-x-3 group">
             <Image
               src="/vamana-logo-transparent.png"
               alt="Vamana Motors"
@@ -47,6 +47,10 @@ export default function Header() {
               priority
               className="h-11 w-auto"
             />
+            <div className="text-xl sm:text-2xl font-bold">
+              <span className="text-blue-600 group-hover:text-blue-700 transition-colors">Vamana</span>
+              <span className="text-slate-800 group-hover:text-slate-900 transition-colors"> Motors</span>
+            </div>
           </Link>
 
           <nav className="hidden md:flex items-center space-x-1">
