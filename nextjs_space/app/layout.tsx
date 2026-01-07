@@ -19,14 +19,21 @@ export const metadata: Metadata = {
     description: '20+ years of trusted car service. Tata authorized + multi-brand service. Call +91 94433 52995',
     images: ['/og-image.jpg'],
     type: 'website',
+    siteName: 'Vamana Motors',
   },
   icons: {
     icon: [
       { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
       { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+      { url: '/favicon-48x48.png', sizes: '48x48', type: 'image/png' },
+      { url: '/favicon-64x64.png', sizes: '64x64', type: 'image/png' },
+      { url: '/favicon-192x192.png', sizes: '192x192', type: 'image/png' },
+      { url: '/favicon-256x256.png', sizes: '256x256', type: 'image/png' },
+      { url: '/favicon-512x512.png', sizes: '512x512', type: 'image/png' },
     ],
     apple: '/apple-touch-icon.png',
   },
+  manifest: '/site.webmanifest',
 }
 
 export default function RootLayout({
@@ -46,7 +53,8 @@ export default function RootLayout({
               '@type': ['AutomotiveBusiness', 'LocalBusiness'],
               name: 'Vamana Motors',
               description: 'Tata Motors Authorized Car Service Centre and Multi-Brand Car Service',
-              image: 'https://cdn.abacus.ai/images/0c59f4ef-60dc-4bf7-9733-ae02eb7984e0.png',
+              image: 'https://vamanamotors.com/vamana-logo-w512.png',
+              logo: 'https://vamanamotors.com/vamana-logo-w512.png',
               '@id': 'https://vamanamotors.com',
               url: 'https://vamanamotors.com',
               telephone: '+919443352995',
